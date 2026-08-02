@@ -1,0 +1,329 @@
+{
+  "format": "internet-field-guide-archive",
+  "formatVersion": 1,
+  "app": "INTERNET FIELD GUIDE",
+  "releaseVersion": "1.0.0",
+  "exportedAt": "2026-08-02T20:30:00.000Z",
+  "schemaVersion": 10,
+  "archiveMeta": {
+    "format": "internet-field-guide-archive",
+    "formatVersion": 1,
+    "archiveId": "ifg-archive-sample-field-notebook-v1",
+    "createdAt": "2026-08-02T20:00:00.000Z",
+    "updatedAt": "2026-08-02T20:30:00.000Z",
+    "lastOpenedWith": "1.0.0",
+    "lastSchemaVersion": 10,
+    "importHistory": []
+  },
+  "manifest": {
+    "specimens": 3,
+    "expeditions": 1,
+    "pages": 2,
+    "trailEntries": 3,
+    "domains": 2,
+    "evidenceRecords": 1,
+    "evidenceBytes": 112,
+    "serializedBytes": 8247
+  },
+  "specimens": [
+    {
+      "id": "ifg-specimen-colophon",
+      "annotationType": "page",
+      "title": "Visible colophon and revision note",
+      "url": "https://example.net/workshop/",
+      "canonicalUrl": "https://example.net/workshop/",
+      "pageTitle": "Workshop Notes",
+      "createdAt": "2026-08-02T20:00:00.000Z",
+      "updatedAt": "2026-08-02T20:00:00.000Z",
+      "observation": "A footer identifies the author, lists the site generator, and shows a page revision date.",
+      "interpretation": "The page presents maintenance as part of the artifact rather than hiding it behind a platform identity.",
+      "confidence": "High",
+      "alternatives": "",
+      "questions": "",
+      "habitat": "Personal website",
+      "condition": "Maintained",
+      "behavior": "Helpful",
+      "specimenType": "Design pattern",
+      "rarity": "Uncommon",
+      "fieldMark": "Leaf · Healthy practice",
+      "revisitOn": "",
+      "tags": [
+        "colophon",
+        "authorship",
+        "maintenance"
+      ],
+      "evidence": [
+        {
+          "id": "ifg-evidence-colophon-note",
+          "name": "Colophon observation.txt",
+          "kind": "text",
+          "mime": "text/plain",
+          "size": 112,
+          "createdAt": "2026-08-02T20:05:00.000Z",
+          "sourceUrl": "https://example.net/workshop/",
+          "captureMethod": "Readable text capture",
+          "hash": "0f3b1160c6cd1479e468b32e0e8dbfa8f8a6ab1f084d34986c235e2267210c12",
+          "hashAlgorithm": "SHA-256",
+          "notes": "Sample evidence payload for integrity verification.",
+          "dataUrl": "",
+          "content": "Field note: The site exposes a visible revision date and a short colophon describing the tools used to build it.",
+          "meta": {
+            "language": "en",
+            "sample": true
+          }
+        }
+      ],
+      "selectedText": "",
+      "selector": "",
+      "quotePrefix": "",
+      "quoteSuffix": "",
+      "expeditionId": "ifg-expedition-handmade-web",
+      "relationships": [
+        {
+          "targetId": "ifg-specimen-navigation",
+          "type": "Similar pattern",
+          "note": "Both expose human authorship through interface details."
+        }
+      ],
+      "discoveryPath": "",
+      "discoveryTrailEntryId": "",
+      "parentSpecimenId": "",
+      "habitatSurvey": null,
+      "lensFinding": null,
+      "selectorCandidates": [],
+      "textAnchor": null,
+      "elementAnchor": null,
+      "annotationStatus": {
+        "status": "restored",
+        "confidence": 1,
+        "method": "page",
+        "attemptedAt": "2026-08-02T20:05:00.000Z",
+        "restoredAt": "2026-08-02T20:05:00.000Z"
+      },
+      "externalArchiveUrl": "",
+      "preservationNotes": "This is fictional sample data intended to demonstrate the archive format.",
+      "archived": false
+    },
+    {
+      "id": "ifg-specimen-plain-html",
+      "annotationType": "highlight",
+      "title": "Plain HTML archive promise",
+      "url": "https://example.net/workshop/archive.html",
+      "canonicalUrl": "https://example.net/workshop/archive.html",
+      "pageTitle": "Workshop Archive",
+      "createdAt": "2026-08-02T20:10:00.000Z",
+      "updatedAt": "2026-08-02T20:12:00.000Z",
+      "observation": "The archive states that older notes remain accessible as standalone HTML files.",
+      "interpretation": "Portability is treated as an ordinary publishing property rather than a special export feature.",
+      "confidence": "High",
+      "alternatives": "",
+      "questions": "",
+      "habitat": "Personal website",
+      "condition": "Preserved",
+      "behavior": "Cooperative",
+      "specimenType": "Technical artifact",
+      "rarity": "Rare",
+      "fieldMark": "Fossil · Obsolete technology",
+      "revisitOn": "",
+      "tags": [
+        "plain-html",
+        "archive",
+        "portability"
+      ],
+      "evidence": [],
+      "selectedText": "Previous field notes remain available as plain HTML files.",
+      "selector": "main article:nth-of-type(2) p",
+      "quotePrefix": "Archive policy: ",
+      "quoteSuffix": " Downloads are optional.",
+      "expeditionId": "ifg-expedition-handmade-web",
+      "relationships": [
+        {
+          "targetId": "ifg-specimen-colophon",
+          "type": "Follow-up",
+          "note": "The archive policy extends the colophon’s maintenance practice."
+        }
+      ],
+      "discoveryPath": "https://example.net/workshop/",
+      "discoveryTrailEntryId": "",
+      "parentSpecimenId": "",
+      "habitatSurvey": null,
+      "lensFinding": null,
+      "selectorCandidates": [
+        "main article:nth-of-type(2) p",
+        "article[data-note=\"archive\"] p"
+      ],
+      "textAnchor": {
+        "exact": "Previous field notes remain available as plain HTML files.",
+        "prefix": "Archive policy: ",
+        "suffix": " Downloads are optional.",
+        "normalized": "previous field notes remain available as plain html files."
+      },
+      "elementAnchor": null,
+      "annotationStatus": {
+        "status": "restored",
+        "confidence": 0.94,
+        "method": "text-quote-context",
+        "attemptedAt": "2026-08-02T20:12:00.000Z",
+        "restoredAt": "2026-08-02T20:12:00.000Z"
+      },
+      "externalArchiveUrl": "",
+      "preservationNotes": "",
+      "archived": false
+    },
+    {
+      "id": "ifg-specimen-navigation",
+      "annotationType": "element",
+      "title": "Handwritten navigation label",
+      "url": "https://example.org/garden/",
+      "canonicalUrl": "https://example.org/garden/",
+      "pageTitle": "Digital Garden",
+      "createdAt": "2026-08-02T20:20:00.000Z",
+      "updatedAt": "2026-08-02T20:22:00.000Z",
+      "observation": "The primary navigation includes a link labeled “things I am still figuring out” rather than a conventional category name.",
+      "interpretation": "The label preserves the author’s uncertainty and makes the navigation part of the site’s voice.",
+      "confidence": "Medium",
+      "alternatives": "It may simply be a temporary category label.",
+      "questions": "Does the wording persist across later revisions?",
+      "habitat": "Personal website",
+      "condition": "Maintained",
+      "behavior": "Playful",
+      "specimenType": "Interface",
+      "rarity": "Uncommon",
+      "fieldMark": "Star · Thoughtful design",
+      "revisitOn": "2026-11-01",
+      "tags": [
+        "navigation",
+        "voice",
+        "digital-garden"
+      ],
+      "evidence": [],
+      "selectedText": "",
+      "selector": "nav a[data-section=\"questions\"]",
+      "quotePrefix": "",
+      "quoteSuffix": "",
+      "expeditionId": "ifg-expedition-handmade-web",
+      "relationships": [
+        {
+          "targetId": "ifg-specimen-colophon",
+          "type": "Similar pattern",
+          "note": "Both use interface text to preserve authorship."
+        }
+      ],
+      "discoveryPath": "https://example.net/workshop/links.html",
+      "discoveryTrailEntryId": "",
+      "parentSpecimenId": "",
+      "habitatSurvey": null,
+      "lensFinding": null,
+      "selectorCandidates": [
+        "nav a[data-section=\"questions\"]",
+        "header nav a:nth-of-type(4)"
+      ],
+      "textAnchor": null,
+      "elementAnchor": {
+        "tag": "a",
+        "role": "link",
+        "text": "things I am still figuring out",
+        "attributes": {
+          "data-section": "questions",
+          "href": "/questions/"
+        },
+        "domPath": "header > nav > a:nth-of-type(4)"
+      },
+      "annotationStatus": {
+        "status": "restored",
+        "confidence": 0.91,
+        "method": "semantic-element",
+        "attemptedAt": "2026-08-02T20:22:00.000Z",
+        "restoredAt": "2026-08-02T20:22:00.000Z"
+      },
+      "externalArchiveUrl": "",
+      "preservationNotes": "",
+      "archived": false
+    }
+  ],
+  "pages": {
+    "https://example.net/workshop/": {
+      "url": "https://example.net/workshop/",
+      "canonicalUrl": "https://example.net/workshop/",
+      "title": "Workshop Notes",
+      "firstSeenAt": "2026-08-02T20:00:00.000Z",
+      "lastSeenAt": "2026-08-02T20:30:00.000Z",
+      "lastCheckedAt": "2026-08-02T20:30:00.000Z",
+      "snapshots": [],
+      "lastComparison": null,
+      "surveys": []
+    },
+    "https://example.org/garden/": {
+      "url": "https://example.org/garden/",
+      "canonicalUrl": "https://example.org/garden/",
+      "title": "Digital Garden",
+      "firstSeenAt": "2026-08-02T20:20:00.000Z",
+      "lastSeenAt": "2026-08-02T20:22:00.000Z",
+      "lastCheckedAt": "",
+      "snapshots": [],
+      "lastComparison": null,
+      "surveys": []
+    }
+  },
+  "expeditions": [
+    {
+      "id": "ifg-expedition-handmade-web",
+      "name": "Handmade Web Survivors",
+      "question": "What design signals make an independent website feel maintained by a person rather than generated by a platform?",
+      "notes": "Collect observable details before interpreting intent.",
+      "conclusion": "The sample remains open-ended. Recurring signals include authored navigation labels, visible revision notes, and small irregularities that preserve human context.",
+      "status": "active",
+      "tags": [
+        "independent-web",
+        "handmade"
+      ],
+      "startedAt": "2026-08-02T20:00:00.000Z",
+      "updatedAt": "2026-08-02T20:25:00.000Z",
+      "completedAt": ""
+    }
+  ],
+  "trailEntries": [
+    {
+      "id": "ifg-trail-1",
+      "url": "https://example.net/workshop/",
+      "title": "Workshop Notes",
+      "referrer": "",
+      "visitedAt": "2026-08-02T20:00:00.000Z",
+      "expeditionId": "ifg-expedition-handmade-web"
+    },
+    {
+      "id": "ifg-trail-2",
+      "url": "https://example.net/workshop/archive.html",
+      "title": "Workshop Archive",
+      "referrer": "https://example.net/workshop/",
+      "visitedAt": "2026-08-02T20:10:00.000Z",
+      "expeditionId": "ifg-expedition-handmade-web"
+    },
+    {
+      "id": "ifg-trail-3",
+      "url": "https://example.org/garden/",
+      "title": "Digital Garden",
+      "referrer": "https://example.net/workshop/links.html",
+      "visitedAt": "2026-08-02T20:20:00.000Z",
+      "expeditionId": "ifg-expedition-handmade-web"
+    }
+  ],
+  "customTaxonomy": {
+    "habitat": [
+      "Digital garden"
+    ],
+    "condition": [],
+    "behavior": [],
+    "specimenType": [
+      "Colophon"
+    ],
+    "rarity": [],
+    "confidence": [],
+    "fieldMark": []
+  },
+  "integrity": {
+    "algorithm": "SHA-256",
+    "hash": "d73f3fe7938c1dd9eb876a42cda8f7cc2498115266db038fecc149684485f102",
+    "scope": "archive-records"
+  }
+}
